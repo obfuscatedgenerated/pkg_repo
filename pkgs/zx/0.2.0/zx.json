@@ -1,0 +1,10 @@
+{
+  "name": "zx",
+  "description": "ZX Spectrum emulator",
+  "usage_suffix": "[snapshot/tape]",
+  "arg_descriptions": {
+    "snapshot/tape": "Optional .sna format snapshot or .tap format tape file to load on startup"
+  },
+  "compat": "3.0.0",
+  "needs_dom": true
+}
