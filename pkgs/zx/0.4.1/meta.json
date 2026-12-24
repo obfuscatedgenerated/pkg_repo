@@ -1,0 +1,12 @@
+{
+  "files": [
+    "zx.js",
+    "zx.json",
+    "48.rom"
+  ],
+  "version": "0.4.1",
+  "deps": [],
+  "triggers": {},
+  "build_timestamp": 1798082051211,
+  "externals": "global"
+}
