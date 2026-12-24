@@ -1,0 +1,11 @@
+{
+  "name": "zx",
+  "description": "ZX Spectrum emulator",
+  "usage_suffix": "<48|128> [snapshot/tape]",
+  "arg_descriptions": {
+    "48|128": "Which ZX Spectrum model to emulate, e.g. zx 48 to emulate the 48k model",
+    "snapshot/tape": "Optional .sna format snapshot or .tap/.tzx format tape file to load on startup"
+  },
+  "compat": "3.0.0",
+  "needs_dom": true
+}
